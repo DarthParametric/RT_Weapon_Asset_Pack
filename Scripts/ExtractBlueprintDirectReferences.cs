@@ -78,25 +78,7 @@ namespace OwlcatModification.Editor.Build.Tasks
                 {
                     var gp = obj["guid"]?.Value<string>();
                     var fp = obj["fileid"]?.Value<long>();
-                    
-                    #region ASSETS_OUTSIDE_MOD_FOLDER_PATCH
-                    string assetPath = AssetDatabase.GUIDToAssetPath(gp);
 
-                    if (assetPath != null && assetPath.Contains("Assets/Modifications"))
-                    {
-                        string modname = m_ModificationParameters.TargetFolderName;
-                        string[] split = assetPath.Split('/');
-                        string assetmod = split[2];
-                        string assetname = split[4];
-
-                        if (assetmod != modname)
-                        {
-                            Debug.Log($"Asset {assetname} ({assetmod}) is from outside the current project, skipping.");
-                            continue;
-                        }
-                    }
-                    #endregion
-                    
                     if (gp != null && fp != null)
                     {
                         var asset = LoadAsset(gp, fp);
@@ -167,10 +149,10 @@ namespace OwlcatModification.Editor.Build.Tasks
             m_BundleBuildContent.Addresses[guid] = guidString;
 
             if (!m_BundleBuildContent.BundleLayout.TryGetValue(bundleName, out var layout))
-                {
-                    m_BundleBuildContent.BundleLayout[bundleName] = layout = new List<GUID>();
-                }
-
+            {
+                m_BundleBuildContent.BundleLayout[bundleName] = layout = new List<GUID>();
+            }
+            
             layout.Add(guid);
         }
     }

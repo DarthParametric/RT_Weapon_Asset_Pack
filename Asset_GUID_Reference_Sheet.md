@@ -58,6 +58,14 @@ A list of all asset GUIDs/FileIds for use when manually editing blueprints. Refe
       },
 ```
 
+`MSW_ForceHammer_2H_Daemonhammer`
+```
+      "m_WeaponModel": {
+        "guid": "c3c1b6793dac9df46abe26b106510329",
+        "fileid": 6780819564790464892
+      },
+```
+
 ## Ranged Prefabs
 `BSW_Bolt_Carbine_Angelus_DP`
 ```
@@ -424,6 +432,22 @@ A list of all asset GUIDs/FileIds for use when manually editing blueprints. Refe
 ```
     "m_Icon": {
       "guid": "b14de2a0d0280bb42a2271a9179d83d9",
+      "fileid": 21300000
+    },
+```
+
+`ICO_MSW_Force_2H_Hammer_Daemonhammer1`
+```
+    "m_Icon": {
+      "guid": "adafc53889a1f7a488a8da8521317c4e",
+      "fileid": 21300000
+    },
+```
+
+`ICO_MSW_Force_2H_Hammer_Daemonhammer2`
+```
+    "m_Icon": {
+      "guid": "54c07d871f9f1834a890acb7d53ed3cc",
       "fileid": 21300000
     },
 ```

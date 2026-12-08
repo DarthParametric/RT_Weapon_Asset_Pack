@@ -9,7 +9,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: -1202703938, guid: faf1e6e97fbc1d343ace363ace29f244, type: 3}
+  m_Script: {fileID: -1202703938, guid: 960bdb745d1377647a590b3928145209, type: 3}
   m_Name: BlueprintDirectReferences
   m_EditorClassIdentifier: 
   m_Entries:
@@ -70,6 +70,15 @@ MonoBehaviour:
   - AssetId: b9d75077ca8c7004eaebcbd5b0882f8f
     FileId: 21300000
     Asset: {fileID: 21300000, guid: b9d75077ca8c7004eaebcbd5b0882f8f, type: 3}
+  - AssetId: adafc53889a1f7a488a8da8521317c4e
+    FileId: 21300000
+    Asset: {fileID: 21300000, guid: adafc53889a1f7a488a8da8521317c4e, type: 3}
+  - AssetId: c3c1b6793dac9df46abe26b106510329
+    FileId: 6780819564790464892
+    Asset: {fileID: 6780819564790464892, guid: c3c1b6793dac9df46abe26b106510329, type: 3}
+  - AssetId: 54c07d871f9f1834a890acb7d53ed3cc
+    FileId: 21300000
+    Asset: {fileID: 21300000, guid: 54c07d871f9f1834a890acb7d53ed3cc, type: 3}
   - AssetId: cfd3be05ef0c1164c905d1b03133cfb5
     FileId: 21300000
     Asset: {fileID: 21300000, guid: cfd3be05ef0c1164c905d1b03133cfb5, type: 3}

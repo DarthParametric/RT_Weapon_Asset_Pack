@@ -26,6 +26,9 @@
 		},
 		"DP_Dummy_ExoticGreatsword_DisplayName": {
 			"Text": "Dummy Exotic Greatsword BP - Do not use",
+		},
+		"DP_Dummy_ForceHammer2H_DisplayName": {
+			"Text": "Dummy Force Hammer 2H BP - Do not use",
 		}
 	}
 }

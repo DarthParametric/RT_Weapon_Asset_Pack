@@ -165,7 +165,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1439461717651414498}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 2011275679, guid: 017604c229ee99e479fac90eee51887f, type: 3}
+  m_Script: {fileID: 2011275679, guid: 10716aac564a30b489eb892350c15dc6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   m_MainHand:
@@ -214,7 +214,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1439461717651414498}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 921470604, guid: 017604c229ee99e479fac90eee51887f, type: 3}
+  m_Script: {fileID: 921470604, guid: 10716aac564a30b489eb892350c15dc6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   m_UseLocatorGroups: 1
@@ -382,7 +382,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1917603897424643576}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 623982101, guid: 017604c229ee99e479fac90eee51887f, type: 3}
+  m_Script: {fileID: 623982101, guid: 10716aac564a30b489eb892350c15dc6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   m_Group:
@@ -438,7 +438,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 2698153252880916404}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 623982101, guid: 017604c229ee99e479fac90eee51887f, type: 3}
+  m_Script: {fileID: 623982101, guid: 10716aac564a30b489eb892350c15dc6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   m_Group:
@@ -494,7 +494,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 4022333114662324287}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 623982101, guid: 017604c229ee99e479fac90eee51887f, type: 3}
+  m_Script: {fileID: 623982101, guid: 10716aac564a30b489eb892350c15dc6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   m_Group:
@@ -550,7 +550,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 4833144202711583013}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 623982101, guid: 017604c229ee99e479fac90eee51887f, type: 3}
+  m_Script: {fileID: 623982101, guid: 10716aac564a30b489eb892350c15dc6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   m_Group:
@@ -606,7 +606,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 7019233547977869257}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 623982101, guid: 017604c229ee99e479fac90eee51887f, type: 3}
+  m_Script: {fileID: 623982101, guid: 10716aac564a30b489eb892350c15dc6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   m_Group:
@@ -662,7 +662,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 7361867150790065930}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 623982101, guid: 017604c229ee99e479fac90eee51887f, type: 3}
+  m_Script: {fileID: 623982101, guid: 10716aac564a30b489eb892350c15dc6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   m_Group:
@@ -718,7 +718,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 7617612461868206902}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 623982101, guid: 017604c229ee99e479fac90eee51887f, type: 3}
+  m_Script: {fileID: 623982101, guid: 10716aac564a30b489eb892350c15dc6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   m_Group:
@@ -774,7 +774,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 7814458643105574550}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 623982101, guid: 017604c229ee99e479fac90eee51887f, type: 3}
+  m_Script: {fileID: 623982101, guid: 10716aac564a30b489eb892350c15dc6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   m_Group:
@@ -830,7 +830,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 8350211001859842609}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 623982101, guid: 017604c229ee99e479fac90eee51887f, type: 3}
+  m_Script: {fileID: 623982101, guid: 10716aac564a30b489eb892350c15dc6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   m_Group:
@@ -886,7 +886,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 9166426731165360142}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 623982101, guid: 017604c229ee99e479fac90eee51887f, type: 3}
+  m_Script: {fileID: 623982101, guid: 10716aac564a30b489eb892350c15dc6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   m_Group:

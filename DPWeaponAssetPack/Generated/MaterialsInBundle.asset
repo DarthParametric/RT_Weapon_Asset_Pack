@@ -9,7 +9,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 699636167, guid: faf1e6e97fbc1d343ace363ace29f244, type: 3}
+  m_Script: {fileID: 699636167, guid: 960bdb745d1377647a590b3928145209, type: 3}
   m_Name: MaterialsInBundle
   m_EditorClassIdentifier: 
   Materials:
@@ -22,6 +22,7 @@ MonoBehaviour:
   - {fileID: 2100000, guid: 255627cad0baeef43b838c22f093ad6e, type: 2}
   - {fileID: 2100000, guid: 9637fb68393053745b1527cc1149845d, type: 2}
   - {fileID: 2100000, guid: 31d32b10762fbdb4a871ce0c2ca48dcf, type: 2}
+  - {fileID: 2100000, guid: 379fe4fff2a616a4790d129242effc0b, type: 2}
   - {fileID: 2100000, guid: c51c36dd99f6cf641a060a018608393c, type: 2}
   - {fileID: 2100000, guid: 168129e5459c56f4aafb02b8474c7c3a, type: 2}
   - {fileID: 2100000, guid: 23e2f78cedbb9eb4198ca4420566db15, type: 2}
