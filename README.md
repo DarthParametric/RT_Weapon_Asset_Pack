@@ -42,11 +42,11 @@ If you have other mods, list them in quotes separated by commas. For example:
 You can move individual mods from the ActiveModifications section to the DisabledModifications section if you want to disable them without physically removing them.
 
 ### For Mod Authors:
-Ensure you have the mod template prepared ([refer to the initial setup guide](https://github.com/WittleWolfie/OwlcatModdingWiki/wiki/Initial-Setup-of-v1.5-Rogue-Trader-Template)) and that you have installed the template component of [MicroPatches](https://github.com/microsoftenator2022/MicroPatches/releases) (MicroPatches-Editor-Installer.exe).
+Ensure you have the mod template prepared ([refer to the initial setup guide](https://github.com/WittleWolfie/OwlcatModdingWiki/wiki/Initial-Setup-of-v1.7-Rogue-Trader-Template)) and that you have installed the template component of [MicroPatches](https://github.com/microsoftenator2022/MicroPatches/releases) (MicroPatches-Editor-Installer.exe).
 
-Download a copy of the asset pack's template folder from the [releases section](https://github.com/DarthParametric/DPWeaponAssetPack/releases/latest) and extract it to `WhRtModTemplate\Assets\Modifications\` alongside your existing mod project/s.
+Clone or download a copy of the repo and move the `DPWeaponAssetPack` / `DPWeaponLascannonVFX` folders to your `WhRtModTemplate\Assets\Modifications\` folder alongside your existing mod project/s.
 
-Download the edited copy of the [ExtractBlueprintDirectReferences.cs](Scripts/ExtractBlueprintDirectReferences.cs) template script. Place it into the template's `WhRtModTemplate\Assets\Editor\Build\Tasks\` folder, overwriting the original when asked.
+**Important!:** Download the edited copy of the [ExtractBlueprintDirectReferences.cs](Scripts/ExtractBlueprintDirectReferences.cs) template script. Place it into the template's `WhRtModTemplate\Assets\Editor\Build\Tasks\` folder, overwriting the original when asked.
 
 Create your own mod project, if you haven't already. Create a new weapon blueprint and under the `m_VisualParameters` section, click the browse button next to the `m_WeaponModel` slot to choose the appropriate weapon prefab from the asset pack. You can also do the same for icons. Once the blueprint has been edited to your requirements, add it to your mod's Blueprint folder. 
 
@@ -54,9 +54,9 @@ Install the enduser mod from Nexus or ModFinder in order to be able to test that
 
 **N.B.:** Make sure you do ***not*** physically include any of the asset pack's content in your own mod folder! Your mod only requires blueprint references. Endusers will need to download the mod version of the asset pack separately. 
 
-Custom VFX are not included in the enduser mod. However, an example lascannon beam VFX project is provided in the release section. You can include its content in your own mod, or use it as a basis to make your own.
+Custom VFX are not included in the enduser mod. However, an example lascannon beam VFX project is provided as a separate mod project. You can include its content in your own mod, or use it as a basis to make your own.
 
-If you are manually editing blueprints rather than using the template, refer to the [GUID reference sheet](Asset_GUID_Reference_Sheet.md) for the values to use.
+If you are manually editing blueprints rather than using the template's blueprint editor  (or using code), refer to the [GUID reference sheet](Asset_GUID_Reference_Sheet.md) for the values to use.
 
 While not strictly necessary, it is suggested that you add the asset pack's ID (DPWeaponAssetPack) to your mod's dependency list. This will ensure that ModFinder will flag it as required when users install your mod.
 
